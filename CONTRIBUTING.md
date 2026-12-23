@@ -17,4 +17,4 @@ Thanks for helping! The bar is simple: **real, original, useful**.
 4. One entry per pull request.
 5. No paid placements, referral links or link shorteners.
 
-Not sure? [Open an issue](../../issues/new?template=new-entry.md) with the link and we'll add it.
+Not sure? [Open an issue](https://github.com/dore202eth/awesome-kimi-k3.2-flash/issues/new?template=new-entry.md) with the link and we'll add it.
