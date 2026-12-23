@@ -81,7 +81,7 @@ In China, launch coverage quotes ¥2 input / ¥8 output / ¥0.04 cached per 1M t
 | vLLM / SGLang / llama.cpp support | ⏳ Waiting on weights |
 | Public API | ⏳ "Coming weeks" |
 
-This table is updated as soon as anything ships. Seen something first? [Open an issue](../../issues/new?template=new-entry.md).
+This table is updated as soon as anything ships. Seen something first? [Open an issue](https://github.com/dore202eth/awesome-kimi-k3.2-flash/issues/new?template=new-entry.md).
 
 ## Showcase
 
