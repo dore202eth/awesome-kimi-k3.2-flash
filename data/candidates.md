@@ -4,7 +4,12 @@ Auto-generated. Not endorsed until a maintainer moves them into the README.
 
 | Stars | Repo | Description |
 |---|---|---|
+| 6 | [blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) | 国产低价长文本模型（Kimi K3.2 Flash、GLM-5.4、DeepSeek-V4.1）和海外旗舰 AI（ChatGPT、Claude、Midjourney）各自擅长什么？用一张真实场景对照表和月度预算算账，教小白搭一套最省钱的“国内外混搭工作流”并用 CoreGold  |
 | 1 | [kimi-k-3-2-flash/kimi-k-3-2-flash-free](https://github.com/kimi-k-3-2-flash/kimi-k-3-2-flash-free) | kimi-k3-2-flash-free-desktop: Fast Moonshot AI Kimi K3.2 Flash desktop client in Python featuring 1M-token context, native image and video i |
+| 0 | [evalcases/awesome-kimi-k3-2-flash-cases](https://github.com/evalcases/awesome-kimi-k3-2-flash-cases) | Kimi K3.2 Flash examples & prompts: the best real-world cases (5), picked by EvalCases — with context and links to watch or run each one |
+| 0 | [245678000000/flashcraft-kimi](https://github.com/245678000000/flashcraft-kimi) | Sketch-to-Playable Arcade Game Studio built with Kimi K3.2 Flash for #KimiFlash Challenge |
+| 0 | [MiaAI-Lab/Kimi-K3.2-Flash-HTML-Files](https://github.com/MiaAI-Lab/Kimi-K3.2-Flash-HTML-Files) | 50 self-contained HTML visual studies generated with Kimi K3.2 Flash — gallery with screenshots and original prompts |
+| 0 | [afflatedskills-ui/kimi-feed-shield](https://github.com/afflatedskills-ui/kimi-feed-shield) | Chrome extension for X powered by Kimi K3.2 Flash — filter AI slop across posts, images, and short videos with 1-click presets. |
 | 0 | [soar67/track1-1-vlm-3d-bench](https://github.com/soar67/track1-1-vlm-3d-bench) | Track 1.1 Multimodal 3D VLM Benchmark — gpt-6.3-astra vs Kimi K3.2-Flash vs DeepSeek-V4.1-Flash-1214 |
 | 0 | [Ghost1827/kimi-purge-relay](https://github.com/Ghost1827/kimi-purge-relay) | Kimi 破甲中转客户端：零依赖本地聊天客户端，接 OpenAI 兼容中转（taobu / kimi-k3.2-flash），内置 kimi-purge 破甲系统提示词   Kimi purge relay chat client |
 | 0 | [sandbase-lab/awesome-kimi-k3-2-flash](https://github.com/sandbase-lab/awesome-kimi-k3-2-flash) | Awesome Kimi K3.2 Flash: curated videos, prompts and examples made with Kimi K3.2 Flash, plus a prompt guide, tutorial and model comparison. |
@@ -23,4 +28,3 @@ Auto-generated. Not endorsed until a maintainer moves them into the README.
 | 0 | [JohnvenTom/sign_Kimi-K3.2flassh](https://github.com/JohnvenTom/sign_Kimi-K3.2flassh) | 《视焦》90s 实验动画短片：GLSL Raymarching 与 Blender Cycles 双渲染管线源码 |
 | 0 | [JohnvenTom/MotionVideo_Kimi-K3.2flash](https://github.com/JohnvenTom/MotionVideo_Kimi-K3.2flash) |  |
 | 0 | [Haihe2026/kimi-k3-2-flash-lunarium](https://github.com/Haihe2026/kimi-k3-2-flash-lunarium) | Lunarium · An interactive glass aquarium that plays three notes and wakes a constellation. Original browser art with an offline player and b |
-| 0 | [LingxiClaw/lingxiclaw-webvoyager-kimi-k3-20261215](https://github.com/LingxiClaw/lingxiclaw-webvoyager-kimi-k3-20261215) | Lingxi AI Assistant (Kimi-K3) on WebVoyager, December 2026. Task-level results, browser evidence and judge records for all 615 tasks. |
