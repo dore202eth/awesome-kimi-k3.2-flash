@@ -12,7 +12,7 @@
 
 </div>
 
-> Kimi K3.2 Flash was released on **December 22, 2026**. API access and open weights are promised "in the coming weeks". ⭐ Star or 👀 Watch this repo to get notified the day they land.
+> Kimi K3.2 Flash was released on **December 22, 2026**. The official Kimi API went live on **December 28, 2026**; open weights are still promised "in the coming weeks". ⭐ Star or 👀 Watch this repo to get notified the day the weights land.
 
 ## Contents
 
@@ -51,11 +51,11 @@ Moonshot is upfront that **K3.1 Pro is still stronger on hard tasks** and that a
 | Kimi app | iOS, Android, HarmonyOS (update to latest) |
 | [Kimi Work](https://www.kimi.ai/products/kimi-work) | Desktop app for Windows and macOS |
 | [Kimi Code](https://www.kimi.ai/code) | Run `/model` and choose Kimi K3.2 Flash |
-| [Kimi API Platform](https://platform.kimi.ai/) | Coming soon (docs still say contact sales) |
+| [Kimi API Platform](https://platform.kimi.ai/) | Live since 2026-12-28, model ID `kimi-k3.2-flash`, $1 minimum top-up ([quickstart](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)) |
 | [OpenRouter](https://openrouter.ai/moonshotai/kimi-k3.2-flash) | Self-serve API since 2026-12-25, model ID `moonshotai/kimi-k3.2-flash`, same list prices |
 ## Pricing
 
-Official API prices per 1M tokens (API not live yet):
+Official API prices per 1M tokens (official API live since 2026-12-28):
 
 | | Price |
 |---|---|
@@ -79,7 +79,7 @@ In China, launch coverage quotes ¥2 input / ¥8 output / ¥0.04 cached per 1M t
 | Parameter count | ⏳ Not disclosed |
 | GGUF / quantized builds | ⏳ Waiting on weights |
 | vLLM / SGLang / llama.cpp support | ⏳ Waiting on weights |
-| Public API | ⏳ Official Kimi platform: "coming weeks" · ✅ 2026-12-25 self-serve via [OpenRouter](https://openrouter.ai/moonshotai/kimi-k3.2-flash) |
+| Public API | ✅ 2026-12-28 official [Kimi API Platform](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) (`kimi-k3.2-flash`) · ✅ 2026-12-25 self-serve via [OpenRouter](https://openrouter.ai/moonshotai/kimi-k3.2-flash) |
 This table is updated as soon as anything ships. Seen something first? [Open an issue](https://github.com/dore202eth/awesome-kimi-k3.2-flash/issues/new?template=new-entry.md).
 
 ## Showcase
