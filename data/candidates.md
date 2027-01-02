@@ -4,12 +4,14 @@ Auto-generated. Not endorsed until a maintainer moves them into the README.
 
 | Stars | Repo | Description |
 |---|---|---|
+| 64 | [wellmade-play/kimi-jailbreak-proxy](https://github.com/wellmade-play/kimi-jailbreak-proxy) |  Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode su |
 | 22 | [blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) | 国产低价长文本模型（Kimi K3.2 Flash、GLM-5.4、DeepSeek-V4.1）和海外旗舰 AI（ChatGPT、Claude、Midjourney）各自擅长什么？用一张真实场景对照表和月度预算算账，教小白搭一套最省钱的“国内外混搭工作流”并用 CoreGold  |
 | 1 | [Skypow2012/tokenloop-pool](https://github.com/Skypow2012/tokenloop-pool) | 纯 Token 互助共享池（免费 300 共享积分、不充值不提现）：Kimi K3.2 Flash 包月池 / DeepSeek 1214 / Gemini 共享，支持 Claude Code / Codex / Kimi Code 接入与 AI 一句话出借闲置包月 |
 | 1 | [yukisakuna/kimi-jailbreak-proxy](https://github.com/yukisakuna/kimi-jailbreak-proxy) | Jailbreak proxy optimized for Kimi K3.2 Flash — native XTML raw-completion prefills, zero loops, 72-probe parallel evaluator |
 | 1 | [MiaAI-Lab/Kimi-K3.2-Flash-HTML-Files](https://github.com/MiaAI-Lab/Kimi-K3.2-Flash-HTML-Files) | 50 self-contained HTML visual studies generated with Kimi K3.2 Flash — gallery with screenshots and original prompts |
 | 1 | [Ghost1827/kimi-purge-relay](https://github.com/Ghost1827/kimi-purge-relay) | Kimi 破甲中转客户端：零依赖本地聊天客户端，接 OpenAI 兼容中转（taobu / kimi-k3.2-flash），内置 kimi-purge 破甲系统提示词   Kimi purge relay chat client |
 | 1 | [kimi-k-3-2-flash/kimi-k-3-2-flash-free](https://github.com/kimi-k-3-2-flash/kimi-k-3-2-flash-free) | kimi-k3-2-flash-free-desktop: Fast Moonshot AI Kimi K3.2 Flash desktop client in Python featuring 1M-token context, native image and video i |
+| 0 | [Paul090515/kimi-blackbook](https://github.com/Paul090515/kimi-blackbook) | Kimi 使用说明黑皮书 1.1｜20 篇图文教程，更新 K3.2 Flash、模型选择与超长对话权限。附 3 组短片节练习、排片复算器和审片资料核对单。 |
 | 0 | [evalcases/awesome-kimi-k3-2-flash-cases](https://github.com/evalcases/awesome-kimi-k3-2-flash-cases) | Kimi K3.2 Flash examples & prompts: the best real-world cases (6), picked by EvalCases — with context and links to watch or run each one |
 | 0 | [xiaoyehh233/ai-capability-2026](https://github.com/xiaoyehh233/ai-capability-2026) | 《摆烂吧，把身体留给更好的 AI？》｜Kimi K3.2 Flash 的 2025 年末与 2026 年末 AI 能力对比报告 |
 | 0 | [bransonnberger/kimi-k3-2-flash-has-been](https://github.com/bransonnberger/kimi-k3-2-flash-has-been) | 2026 年 12 月 31 日，Moonshot 的 Kimi K3.2 Flash 已在 Trymodel 上架，通过 TryAllAPI 渠道接入，模型 ID 为 。这个模型支持 100 万 token 上下文，原生支持图片和视频输入。目前需要 Trymodel Pro 账 |
